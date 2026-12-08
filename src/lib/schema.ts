@@ -15,7 +15,7 @@ export const WEBSITE_ID = abs('/#website');
 
 export function businessNode(logoUrl: string, imageUrl: string) {
   const node: Record<string, unknown> = {
-    '@type': ['HouseCleaningService', 'LocalBusiness'],
+    '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'],
     '@id': ORG_ID,
     name: SITE.name,
     alternateName: SITE.shortName,
