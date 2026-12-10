@@ -35,3 +35,7 @@
 /wp-admin/*                    /                                        301
 /wp-login.php                  /                                        301
 /xmlrpc.php                    /                                        301
+
+# Short link for asking customers for a Google review
+/review    https://g.page/r/CbDA74B1uf0AEBM/review   302
+/review/   https://g.page/r/CbDA74B1uf0AEBM/review   302
